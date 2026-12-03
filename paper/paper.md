@@ -17,14 +17,14 @@ authors:
     orcid: 0000-0002-6290-553X
     affiliation: 1
 affiliations:
- - name: Univ Rennes, Inria, CNRS, Inserm
-   index: 1
- - name: LTSI, France
-   index: 2
-- name: Independent Researcher, France
-   index: 3
- - name: Null
-   index: 4
+  - name: Univ Rennes, Inria, CNRS, Inserm
+    index: 1
+  - name: LTSI, France
+    index: 2
+  - name: Independent Researcher, France
+    index: 3
+  - name: Null
+    index: 4
 date: 27 November 2026
 bibliography: paper.bib
 ---
